@@ -14,13 +14,6 @@
     "pushedAt": "2026-11-14T16:26:36Z"
   },
   {
-    "name": "claude-working-style",
-    "url": "https://github.com/MubiZero/claude-working-style",
-    "language": "Shell",
-    "license": "MIT",
-    "pushedAt": "2026-11-14T20:00:11Z"
-  },
-  {
     "name": "dev-notes",
     "url": "https://github.com/MubiZero/dev-notes",
     "language": null,
@@ -30,9 +23,9 @@
   {
     "name": "docs-hygiene",
     "url": "https://github.com/MubiZero/docs-hygiene",
-    "language": null,
+    "language": "Shell",
     "license": "MIT",
-    "pushedAt": "2026-11-14T15:22:02Z"
+    "pushedAt": "2026-11-22T23:25:56Z"
   },
   {
     "name": "DuTaksim",
@@ -46,7 +39,14 @@
     "url": "https://github.com/MubiZero/interface-limb",
     "language": "Shell",
     "license": "MIT",
-    "pushedAt": "2026-11-19T05:07:46Z"
+    "pushedAt": "2026-11-23T05:41:38Z"
+  },
+  {
+    "name": "live-progress",
+    "url": "https://github.com/MubiZero/live-progress",
+    "language": "HTML",
+    "license": null,
+    "pushedAt": "2026-11-23T05:41:22Z"
   },
   {
     "name": "madadrehabuz",
@@ -65,23 +65,23 @@
   {
     "name": "mobile-release",
     "url": "https://github.com/MubiZero/mobile-release",
-    "language": null,
+    "language": "Shell",
     "license": "MIT",
-    "pushedAt": "2026-11-14T15:43:18Z"
+    "pushedAt": "2026-11-22T23:25:54Z"
   },
   {
     "name": "mubi.dev",
     "url": "https://github.com/MubiZero/mubi.dev",
     "language": "TypeScript",
     "license": "MIT",
-    "pushedAt": "2026-11-21T12:03:49Z"
+    "pushedAt": "2026-11-22T12:15:31Z"
   },
   {
     "name": "postgres-migrations",
     "url": "https://github.com/MubiZero/postgres-migrations",
-    "language": null,
+    "language": "Shell",
     "license": "MIT",
-    "pushedAt": "2026-11-14T15:46:12Z"
+    "pushedAt": "2026-11-22T23:25:52Z"
   },
   {
     "name": "RabbitFarm",
@@ -93,16 +93,16 @@
   {
     "name": "runway",
     "url": "https://github.com/MubiZero/runway",
-    "language": null,
+    "language": "Shell",
     "license": "MIT",
-    "pushedAt": "2026-11-14T15:47:09Z"
+    "pushedAt": "2026-11-22T23:25:59Z"
   },
   {
     "name": "store-screenshots",
     "url": "https://github.com/MubiZero/store-screenshots",
     "language": "JavaScript",
     "license": "MIT",
-    "pushedAt": "2026-11-14T15:37:54Z"
+    "pushedAt": "2026-11-23T05:41:40Z"
   },
   {
     "name": "SynergyDMS",
@@ -117,5 +117,12 @@
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2025-08-07T05:18:22Z"
+  },
+  {
+    "name": "working-style",
+    "url": "https://github.com/MubiZero/working-style",
+    "language": "Python",
+    "license": "MIT",
+    "pushedAt": "2026-11-23T00:45:35Z"
   }
 ]
