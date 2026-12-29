@@ -4,7 +4,7 @@
     "url": "https://github.com/MubiZero/afk4.net",
     "language": "C#",
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-22T11:58:33Z"
+    "pushedAt": "2026-12-29T08:10:17Z"
   },
   {
     "name": "claude-progress-bar",
@@ -39,7 +39,7 @@
     "url": "https://github.com/MubiZero/interface-limb",
     "language": "TypeScript",
     "license": "MIT",
-    "pushedAt": "2026-12-22T04:22:09Z"
+    "pushedAt": "2026-12-29T05:02:25Z"
   },
   {
     "name": "live-progress",
@@ -74,7 +74,7 @@
     "url": "https://github.com/MubiZero/mubi.dev",
     "language": "TypeScript",
     "license": "MIT",
-    "pushedAt": "2026-12-27T10:56:14Z"
+    "pushedAt": "2026-12-28T12:47:01Z"
   },
   {
     "name": "music-stack",
@@ -130,6 +130,6 @@
     "url": "https://github.com/MubiZero/working-style",
     "language": "Python",
     "license": "MIT",
-    "pushedAt": "2026-12-22T04:19:28Z"
+    "pushedAt": "2026-12-29T05:02:25Z"
   }
 ]
